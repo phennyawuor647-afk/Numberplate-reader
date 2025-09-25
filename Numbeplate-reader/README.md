@@ -1,28 +1,25 @@
-# Vehicle-Number-Plate-Reading
-This project is used to read the images of the vehicle licence number, convert that licence number to text and store the licence of it in a CSV file with date and time.
 
-## Application
-This project can be used in parking area to keep track of every vehicle and make parking process easier. 
 
-## Demo
-![Image](https://github.com/vjgpt/Vehicle-Number-Plate-Reading/blob/c06ff5289654afb5360c4d97ef66c448e43e4b5e/output.png)
+![Image](https://media.istockphoto.com/id/2150093822/vector/smart-lpr-anpr-alpr-camera-solutions-landing-page-automatic-license-plate-recognition-and.jpg?s=2048x2048&w=is&k=20&c=y1MeVmcVmQybvYWHGPu0chRtbKC7ThXU787rfopqWW4=)
 
-## Dependencies
-- OpenCV
-- Pandas
-- [Tesseract 4](https://github.com/tesseract-ocr/tesseract/wiki)
 
 ## Usage
 
-- `data.csv` contains the date, time and vehicle licence number.
-- Tesseract is a library which uses OCR engine.
-- Tesseract contain more than hundred languages to choose, if you want to change:
-  - Open `test.py` and change the`config` variable.
-  - In `config` variable change **'eng'** to your preferred language.
-- Use Tesseract 4 as this is the latest version which uses LSTM network.
+`data.csv` includes the date, time, and vehicle license plate number.
+
+- Tesseract is a library that utilizes an OCR engine.
+
+- Tesseract includes over a hundred languages to select from; if you wish to modify:
+
+- Access `test.py` and modify the `config` variable.
+
+- In the `config` variable, modify **'eng'** to your chosen language.
+
+- Utilize Tesseract 4 since it is the most recent version that employs an LSTM network
 
 
-Run the following:
+
+Run 
 
     python test.py
     
