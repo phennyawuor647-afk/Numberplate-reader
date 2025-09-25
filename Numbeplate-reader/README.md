@@ -1,6 +1,6 @@
 
 
-![Image](https://media.istockphoto.com/id/2150093822/vector/smart-lpr-anpr-alpr-camera-solutions-landing-page-automatic-license-plate-recognition-and.jpg?s=2048x2048&w=is&k=20&c=y1MeVmcVmQybvYWHGPu0chRtbKC7ThXU787rfopqWW4=)
+![Image](https://www.freepik.com/free-vector/anpr-technology-isometric-landing-page-automatic-number-plates-recognition-car-registration-speed-detection-location-tracking-radar-road-traffic-rule-violation-cameras-3d-vector-web-banner_21376660.htm#fromView=keyword&page=1&position=43&uuid=7dd765db-ff98-4282-9fe5-04548e7a2e05&query=License+plate+recognition+camera)
 
 
 ## Usage
